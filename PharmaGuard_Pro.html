@@ -1,0 +1,1772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#1a2e1a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="PharmaGuard">
+<title>PharmaGuard Pro</title>
+<link rel="manifest" href="data:application/json;base64,ewogICJuYW1lIjogIlBoYXJtYUd1YXJkIFBybyIsCiAgInNob3J0X25hbWUiOiAiUGhhcm1hR3VhcmQiLAogICJkZXNjcmlwdGlvbiI6ICJHUzEgUGhhcm1hY3kgU2Nhbm5lciBQV0Eg4oCUIEJ5IFRoZSBDb21wbGV0ZSBQaGFybWFjaXN0IMK3IFZ5c2FraCBDaGFuZHJhbiIsCiAgInN0YXJ0X3VybCI6ICIvaW5kZXguaHRtbCIsCiAgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsCiAgIm9yaWVudGF0aW9uIjogInBvcnRyYWl0LXByaW1hcnkiLAogICJ0aGVtZV9jb2xvciI6ICIjMWEyZTFhIiwKICAiYmFja2dyb3VuZF9jb2xvciI6ICIjMWEyZTFhIiwKICAiY2F0ZWdvcmllcyI6IFsibWVkaWNhbCIsICJoZWFsdGgiLCAicHJvZHVjdGl2aXR5Il0sCiAgImxhbmciOiAiZW4iLAogICJpY29ucyI6IFsKICAgIHsKICAgICAgInNyYyI6ICJkYXRhOmltYWdlL3N2Zyt4bWwsPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxOTIgMTkyJz48cmVjdCB3aWR0aD0nMTkyJyBoZWlnaHQ9JzE5MicgZmlsbD0nJTIzMWEyZTFhJyByeD0nMzInLz48cmVjdCB4PSc1NicgeT0nNTYnIHdpZHRoPSc4MCcgaGVpZ2h0PSc4MCcgcng9JzgnIGZpbGw9J25vbmUnIHN0cm9rZT0nJTIzZDRlODQwJyBzdHJva2Utd2lkdGg9JzQnLz48bGluZSB4MT0nNzYnIHkxPSc1NicgeDI9Jzc2JyB5Mj0nMTM2JyBzdHJva2U9JyUyM2Q0ZTg0MCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PGxpbmUgeDE9Jzk2JyB5MT0nNTYnIHgyPSc5NicgeTI9JzEzNicgc3Ryb2tlPSclMjNkNGU4NDAnIHN0cm9rZS13aWR0aD0nNCcvPjxsaW5lIHgxPScxMTYnIHkxPSc1NicgeDI9JzExNicgeTI9JzEzNicgc3Ryb2tlPSclMjNkNGU4NDAnIHN0cm9rZS13aWR0aD0nNCcvPjwvc3ZnPiIsCiAgICAgICJzaXplcyI6ICIxOTJ4MTkyIiwKICAgICAgInR5cGUiOiAiaW1hZ2Uvc3ZnK3htbCIsCiAgICAgICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSIKICAgIH0sCiAgICB7CiAgICAgICJzcmMiOiAiZGF0YTppbWFnZS9zdmcreG1sLDxzdmcgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyB2aWV3Qm94PScwIDAgNTEyIDUxMic+PHJlY3Qgd2lkdGg9JzUxMicgaGVpZ2h0PSc1MTInIGZpbGw9JyUyMzFhMmUxYScgcng9JzgwJy8+PHJlY3QgeD0nMTQwJyB5PScxNDAnIHdpZHRoPScyMzInIGhlaWdodD0nMjMyJyByeD0nMTYnIGZpbGw9J25vbmUnIHN0cm9rZT0nJTIzZDRlODQwJyBzdHJva2Utd2lkdGg9JzEwJy8+PGxpbmUgeDE9JzE5NicgeTE9JzE0MCcgeDI9JzE5NicgeTI9JzM3Micgc3Ryb2tlPSclMjNkNGU4NDAnIHN0cm9rZS13aWR0aD0nMTAnLz48bGluZSB4MT0nMjU2JyB5MT0nMTQwJyB4Mj0nMjU2JyB5Mj0nMzcyJyBzdHJva2U9JyUyM2Q0ZTg0MCcgc3Ryb2tlLXdpZHRoPScxMCcvPjxsaW5lIHgxPSczMTYnIHkxPScxNDAnIHgyPSczMTYnIHkyPSczNzInIHN0cm9rZT0nJTIzZDRlODQwJyBzdHJva2Utd2lkdGg9JzEwJy8+PC9zdmc+IiwKICAgICAgInNpemVzIjogIjUxMng1MTIiLAogICAgICAidHlwZSI6ICJpbWFnZS9zdmcreG1sIiwKICAgICAgInB1cnBvc2UiOiAiYW55IG1hc2thYmxlIgogICAgfQogIF0KfQo=">
+<link rel="apple-touch-icon" href="icon-192.svg">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════
+   PHARMAGUARD PRO — Glassmorphism Lemon-Leaf PWA
+   By The Complete Pharmacist · Vysakh Chandran
+═══════════════════════════════════════════════ */
+:root {
+  /* Lemon-Leaf Palette */
+  --leaf-dark:    #1a2e1a;
+  --leaf-mid:     #2d4a2d;
+  --leaf-bright:  #4a7c4a;
+  --leaf-light:   #7ab87a;
+  --lemon-vivid:  #d4e840;
+  --lemon-bright: #e8f55a;
+  --lemon-soft:   #f0f8a0;
+  --lemon-pale:   #f7fcd4;
+
+  /* Glassmorphism surfaces */
+  --glass-white:  rgba(255,255,255,0.08);
+  --glass-white2: rgba(255,255,255,0.13);
+  --glass-white3: rgba(255,255,255,0.18);
+  --glass-border: rgba(255,255,255,0.18);
+  --glass-border2:rgba(212,232,64,0.35);
+  --glass-shadow: rgba(0,0,0,0.35);
+
+  /* Status */
+  --status-ok:      #d4e840;
+  --status-ok-bg:   rgba(212,232,64,0.15);
+  --status-warn:    #FF893B;
+  --status-warn-bg: rgba(255,137,59,0.15);
+  --status-danger:  #ef4444;
+  --status-danger-bg:rgba(239,68,68,0.15);
+
+  /* Text */
+  --text-primary:   #f0f8e8;
+  --text-secondary: rgba(240,248,232,0.65);
+  --text-muted:     rgba(240,248,232,0.38);
+
+  --font: 'Plus Jakarta Sans', sans-serif;
+  --radius: 20px;
+  --radius-sm: 12px;
+}
+
+/* THEME VARIATIONS */
+[data-theme="midnight"] {
+  --leaf-dark:   #0d0d1a;
+  --leaf-mid:    #1a1a2e;
+  --leaf-bright: #2d2d5a;
+  --lemon-vivid: #007AFF;
+  --lemon-bright:#4da6ff;
+  --lemon-soft:  #b3d4ff;
+}
+[data-theme="amber"] {
+  --leaf-dark:   #1a1000;
+  --leaf-mid:    #2e1f00;
+  --leaf-bright: #4a3200;
+  --lemon-vivid: #FFC107;
+  --lemon-bright:#FFD54F;
+  --lemon-soft:  #FFF9C4;
+}
+[data-theme="rose"] {
+  --leaf-dark:   #1a0d1a;
+  --leaf-mid:    #2e1a2e;
+  --leaf-bright: #5a2d5a;
+  --lemon-vivid: #f43f5e;
+  --lemon-bright:#fb7185;
+  --lemon-soft:  #fecdd3;
+}
+
+*,*::before,*::after { box-sizing:border-box; margin:0; padding:0; -webkit-tap-highlight-color:transparent; }
+
+html,body {
+  font-family: var(--font);
+  background: var(--leaf-dark);
+  color: var(--text-primary);
+  height: 100%; overflow: hidden;
+}
+
+/* ── BACKGROUND MESH ── */
+.bg-mesh {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 80% 60% at 20% 10%, rgba(74,124,74,0.55) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 80% 80%, rgba(212,232,64,0.18) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 40% at 60% 30%, rgba(45,74,45,0.4) 0%, transparent 50%),
+    linear-gradient(160deg, var(--leaf-dark) 0%, var(--leaf-mid) 50%, var(--leaf-dark) 100%);
+}
+.bg-blob {
+  position: fixed; border-radius: 50%; filter: blur(60px);
+  pointer-events: none; z-index: 0;
+}
+.blob1 { width:400px;height:400px;top:-100px;left:-100px;background:rgba(74,124,74,0.3); animation:blobFloat 8s ease-in-out infinite; }
+.blob2 { width:300px;height:300px;bottom:-50px;right:-50px;background:rgba(212,232,64,0.15); animation:blobFloat 10s ease-in-out infinite reverse; }
+@keyframes blobFloat {
+  0%,100% { transform:translate(0,0) scale(1); }
+  50%      { transform:translate(20px,15px) scale(1.08); }
+}
+
+/* ── SPLASH ── */
+#splash {
+  position:fixed;inset:0;z-index:9999;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background: linear-gradient(160deg, var(--leaf-dark), var(--leaf-mid));
+}
+.splash-glass {
+  background: var(--glass-white2);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid var(--glass-border);
+  border-radius: 32px;
+  padding: 2.5rem 3rem;
+  text-align: center;
+  box-shadow: 0 32px 64px var(--glass-shadow);
+  animation: splashPop .6s cubic-bezier(.16,1,.3,1) both;
+}
+@keyframes splashPop { from{opacity:0;transform:scale(.85)} to{opacity:1;transform:scale(1)} }
+.splash-icon { font-size:3rem; margin-bottom:.75rem; }
+.splash-app-name {
+  font-family:'Dancing Script',cursive;
+  font-size:2.8rem;font-weight:700;
+  color:#fff;
+  text-shadow:0 0 40px rgba(212,232,64,.5);
+  line-height:1;
+}
+.splash-tagline { font-size:.75rem;color:var(--lemon-vivid);letter-spacing:.15em;text-transform:uppercase;margin-top:.4rem; }
+.splash-by { font-size:.7rem;color:var(--text-muted);margin-top:.5rem; }
+.splash-bar-wrap { margin-top:2rem;width:220px; }
+.splash-bar { height:3px;background:rgba(255,255,255,.1);border-radius:2px;overflow:hidden; }
+.splash-fill { height:100%;width:0%;background:linear-gradient(90deg,var(--leaf-light),var(--lemon-vivid));border-radius:2px;transition:width .3s ease; }
+.splash-msg { font-size:.7rem;color:var(--text-muted);margin-top:.5rem; }
+
+/* ── APP SHELL ── */
+#app { position:fixed;inset:0;z-index:1;display:flex;flex-direction:column;overflow:hidden; }
+
+/* ── HEADER ── */
+.app-header {
+  flex-shrink:0;
+  background: rgba(26,46,26,0.7);
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--glass-border);
+  padding:calc(env(safe-area-inset-top,0px) + 10px) 15px 10px;
+  z-index:50;
+}
+.header-row { display:flex;align-items:center;justify-content:space-between; }
+.header-brand { display:flex;align-items:center;gap:.6rem; }
+.header-icon-box {
+  width:36px;height:36px;border-radius:10px;
+  background:var(--glass-white2);border:1px solid var(--glass-border2);
+  display:flex;align-items:center;justify-content:center;font-size:1.1rem;
+}
+.header-name-wrap {}
+.header-app-name {
+  font-family:'Dancing Script',cursive;
+  font-size:1.3rem;font-weight:700;color:#fff;line-height:1;
+}
+.header-app-sub { font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--lemon-vivid);margin-top:1px; }
+.header-actions { display:flex;align-items:center;gap:.5rem; }
+.hbtn {
+  background:var(--glass-white);border:1px solid var(--glass-border);
+  color:var(--text-secondary);width:34px;height:34px;border-radius:10px;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  font-size:.9rem;transition:all .18s;
+}
+.hbtn:hover { background:var(--glass-white2);color:var(--lemon-vivid);border-color:var(--glass-border2); }
+.session-pill {
+  background:var(--glass-white);border:1px solid var(--glass-border);
+  color:var(--text-secondary);font-size:.62rem;font-weight:700;
+  padding:.2rem .6rem;border-radius:20px;cursor:pointer;transition:all .18s;
+  letter-spacing:.04em;
+}
+.session-pill:hover { background:var(--glass-white2);color:var(--lemon-vivid); }
+
+/* ── SCAN ZONE (top 42%) ── */
+.scan-zone {
+  flex-shrink:0;
+  height:42vh;min-height:200px;max-height:320px;
+  display:flex;flex-direction:column;
+  padding:.6rem .8rem .4rem;gap:.5rem;
+  position:relative;
+}
+.scan-viewport {
+  flex:1;
+  background:var(--glass-white);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius);
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  position:relative;overflow:hidden;
+  box-shadow:0 8px 32px var(--glass-shadow),inset 0 1px 0 rgba(255,255,255,.12);
+}
+/* Corner brackets */
+.scan-viewport::before,.scan-viewport::after {
+  content:'';position:absolute;width:28px;height:28px;
+  border-color:var(--lemon-vivid);border-style:solid;
+}
+.scan-viewport::before { top:12px;left:12px;border-width:2.5px 0 0 2.5px;border-radius:4px 0 0 0; }
+.scan-viewport::after  { bottom:12px;right:12px;border-width:0 2.5px 2.5px 0;border-radius:0 0 4px 0; }
+.corner-tr,.corner-bl {
+  position:absolute;width:28px;height:28px;
+  border-color:var(--lemon-vivid);border-style:solid;
+  pointer-events:none;
+}
+.corner-tr { top:12px;right:12px;border-width:2.5px 2.5px 0 0;border-radius:0 4px 0 0; }
+.corner-bl { bottom:12px;left:12px;border-width:0 0 2.5px 2.5px;border-radius:0 0 0 4px; }
+
+.scan-line {
+  position:absolute;width:75%;height:2px;
+  background:linear-gradient(90deg,transparent,var(--lemon-vivid),transparent);
+  border-radius:1px;
+  animation:scanLine 2.5s ease-in-out infinite;
+  opacity:.8;
+}
+@keyframes scanLine {
+  0%   { top:20%;opacity:.5; }
+  50%  { top:75%;opacity:1; }
+  100% { top:20%;opacity:.5; }
+}
+.scan-idle-text { font-size:.72rem;color:var(--text-muted);letter-spacing:.08em;text-transform:uppercase;margin-top:8px; }
+.scan-status-dot {
+  width:8px;height:8px;border-radius:50%;
+  background:var(--lemon-vivid);
+  box-shadow:0 0 8px var(--lemon-vivid);
+  animation:pulse 2s ease infinite;
+}
+@keyframes pulse {
+  0%,100%{box-shadow:0 0 6px var(--lemon-vivid);}
+  50%    {box-shadow:0 0 18px var(--lemon-vivid),0 0 30px rgba(212,232,64,.3);}
+}
+.scan-center { display:flex;flex-direction:column;align-items:center;gap:.5rem; }
+
+/* Scan input row */
+.scan-input-row {
+  display:flex;gap:.5rem;align-items:center;
+}
+.scan-input-wrap {
+  flex:1;display:flex;align-items:center;gap:.5rem;
+  background:var(--glass-white2);
+  backdrop-filter:blur(12px);
+  border:1px solid var(--glass-border);
+  border-radius:50px;
+  padding:.5rem .5rem .5rem 1rem;
+  transition:border-color .2s;
+}
+.scan-input-wrap:focus-within { border-color:var(--glass-border2);box-shadow:0 0 0 3px rgba(212,232,64,.1); }
+.scan-field {
+  flex:1;background:none;border:none;outline:none;
+  font-family:var(--font);font-size:.85rem;font-weight:600;
+  color:var(--text-primary);
+}
+.scan-field::placeholder { color:var(--text-muted); }
+.scan-go {
+  background:var(--lemon-vivid);color:var(--leaf-dark);
+  border:none;border-radius:50px;
+  padding:.48rem 1.1rem;font-family:var(--font);
+  font-size:.72rem;font-weight:900;letter-spacing:.05em;
+  cursor:pointer;transition:all .15s;
+  flex-shrink:0;
+}
+.scan-go:hover { background:var(--lemon-bright);transform:scale(1.03); }
+.scan-go:active { transform:scale(.97); }
+
+/* ── RESULTS ZONE (bottom 58%) ── */
+.results-zone {
+  flex:1;overflow-y:auto;
+  padding:.5rem .8rem calc(env(safe-area-inset-bottom,0px) + 60px);
+  scrollbar-width:none;
+}
+.results-zone::-webkit-scrollbar { display:none; }
+
+/* ── SCAN RESULT WIDGET ── */
+.scan-widget {
+  border-radius:var(--radius);
+  margin-bottom:.65rem;
+  overflow:hidden;
+  animation:widgetIn .3s cubic-bezier(.16,1,.3,1) both;
+  position:relative;
+}
+@keyframes widgetIn {
+  from{opacity:0;transform:translateY(16px) scale(.97)}
+  to{opacity:1;transform:translateY(0) scale(1)}
+}
+
+/* Status colour themes for widget */
+.widget-ok {
+  background:linear-gradient(135deg,rgba(74,124,74,0.5),rgba(122,184,122,0.3));
+  border:1px solid rgba(122,184,122,0.4);
+  box-shadow:0 4px 24px rgba(74,124,74,0.3),inset 0 1px 0 rgba(255,255,255,.1);
+}
+.widget-warn {
+  background:linear-gradient(135deg,rgba(255,137,59,0.45),rgba(255,180,100,0.25));
+  border:1px solid rgba(255,137,59,0.45);
+  box-shadow:0 4px 24px rgba(255,137,59,0.25),inset 0 1px 0 rgba(255,255,255,.1);
+}
+.widget-danger {
+  background:linear-gradient(135deg,rgba(239,68,68,0.5),rgba(255,100,100,0.3));
+  border:1px solid rgba(239,68,68,0.5);
+  box-shadow:0 4px 24px rgba(239,68,68,0.3),inset 0 1px 0 rgba(255,255,255,.1);
+}
+.widget-unknown {
+  background:var(--glass-white2);
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+  border:1px solid var(--glass-border);
+  box-shadow:0 4px 24px var(--glass-shadow);
+}
+
+.widget-inner { padding:.9rem 1rem; }
+
+/* Product name — big header */
+.widget-name {
+  font-size:1.05rem;font-weight:900;
+  color:#fff;line-height:1.25;
+  margin-bottom:.5rem;
+  text-shadow:0 1px 8px rgba(0,0,0,.3);
+}
+.widget-name.not-found { color:rgba(255,255,255,.6);font-size:.9rem;font-style:italic; }
+
+/* Expiry + Batch subheader row */
+.widget-subheader {
+  display:flex;gap:.5rem;align-items:center;
+  margin-bottom:.7rem;flex-wrap:wrap;
+}
+.exp-badge,.batch-badge {
+  display:flex;align-items:center;gap:.3rem;
+  background:rgba(0,0,0,.2);
+  border:1px solid rgba(255,255,255,.15);
+  border-radius:20px;padding:.25rem .65rem;
+  font-size:.72rem;font-weight:800;color:#fff;
+}
+.exp-badge.expired { background:rgba(239,68,68,.35);border-color:rgba(239,68,68,.5); }
+.exp-badge.soon    { background:rgba(255,137,59,.35);border-color:rgba(255,137,59,.5); }
+.exp-badge.ok      { background:rgba(122,184,122,.25);border-color:rgba(122,184,122,.4); }
+.badge-dot { width:6px;height:6px;border-radius:50%;flex-shrink:0; }
+.badge-dot.red    { background:#ef4444;box-shadow:0 0 6px #ef4444; }
+.badge-dot.orange { background:#FF893B;box-shadow:0 0 6px #FF893B; }
+.badge-dot.green  { background:var(--lemon-vivid);box-shadow:0 0 6px var(--lemon-vivid); }
+
+/* Small detail fields grid */
+.widget-fields {
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:.35rem .6rem;
+}
+.wf {
+  background:rgba(0,0,0,.18);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:8px;padding:.35rem .55rem;
+}
+.wf-lbl { font-size:.55rem;font-weight:700;color:rgba(255,255,255,.45);letter-spacing:.07em;text-transform:uppercase;margin-bottom:.1rem; }
+.wf-val { font-size:.75rem;font-weight:700;color:#fff;line-height:1.3;word-break:break-word; }
+
+/* Widget actions */
+.widget-actions {
+  display:flex;gap:.4rem;padding:.5rem 1rem .65rem;
+  border-top:1px solid rgba(255,255,255,.08);
+}
+.wa-btn {
+  flex:1;background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.12);
+  color:rgba(255,255,255,.7);
+  font-family:var(--font);font-size:.65rem;font-weight:700;
+  padding:.35rem .4rem;border-radius:8px;cursor:pointer;
+  transition:all .15s;letter-spacing:.04em;
+  display:flex;align-items:center;justify-content:center;gap:.25rem;
+}
+.wa-btn:hover { background:rgba(255,255,255,.15);color:#fff; }
+.wa-btn.edit-active { background:rgba(212,232,64,.2);border-color:rgba(212,232,64,.4);color:var(--lemon-vivid); }
+
+/* Edit overlay inside widget */
+.widget-edit {
+  background:rgba(0,0,0,.25);
+  border-top:1px solid rgba(255,255,255,.08);
+  padding:.7rem 1rem;
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:.4rem;
+}
+.we-group label { display:block;font-size:.58rem;font-weight:700;color:rgba(255,255,255,.45);letter-spacing:.07em;text-transform:uppercase;margin-bottom:.2rem; }
+.we-group input {
+  width:100%;background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:7px;padding:.35rem .55rem;
+  color:#fff;font-family:var(--font);font-size:.78rem;font-weight:600;
+  outline:none;transition:border-color .15s;
+}
+.we-group input:focus { border-color:var(--glass-border2); }
+.we-save-btn {
+  grid-column:1/-1;
+  background:var(--lemon-vivid);color:var(--leaf-dark);
+  border:none;border-radius:9px;padding:.45rem;
+  font-family:var(--font);font-size:.75rem;font-weight:900;
+  cursor:pointer;transition:all .15s;letter-spacing:.04em;
+}
+.we-save-btn:hover { background:var(--lemon-bright); }
+
+/* ── EMPTY STATE ── */
+.empty-state {
+  display:flex;flex-direction:column;align-items:center;
+  justify-content:center;padding:2.5rem 1rem;
+  text-align:center;
+}
+.empty-glass {
+  background:var(--glass-white);
+  backdrop-filter:blur(16px);
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius);
+  padding:2rem 1.5rem;width:100%;
+}
+.empty-icon-wrap {
+  width:64px;height:64px;border-radius:18px;
+  background:var(--glass-white2);border:1px solid var(--glass-border2);
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 1rem;font-size:1.6rem;
+}
+.empty-title { font-size:.95rem;font-weight:800;color:var(--text-primary);margin-bottom:.35rem; }
+.empty-sub { font-size:.75rem;color:var(--text-muted);line-height:1.7;margin-bottom:1.2rem; }
+
+/* ── BOTTOM NAV ── */
+.bottom-nav {
+  position:fixed;bottom:0;left:50%;transform:translateX(-50%);
+  width:100%;max-width:480px;
+  background:rgba(26,46,26,0.8);
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  border-top:1px solid var(--glass-border);
+  display:flex;
+  padding:0 .5rem calc(env(safe-area-inset-bottom,0px) + 4px) .5rem;
+  z-index:60;
+}
+.nav-item {
+  flex:1;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  padding:.55rem .3rem .4rem;
+  cursor:pointer;transition:all .18s;
+  border-radius:12px;
+  position:relative;
+}
+.nav-item:hover { background:var(--glass-white); }
+.nav-item.active { background:rgba(212,232,64,.12); }
+.nav-icon { font-size:1.1rem;line-height:1;margin-bottom:.18rem; }
+.nav-label { font-size:.55rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-muted);transition:color .18s; }
+.nav-item.active .nav-label { color:var(--lemon-vivid); }
+.nav-badge {
+  position:absolute;top:.3rem;right:.3rem;
+  background:var(--status-danger);color:#fff;
+  font-size:.52rem;font-weight:900;
+  width:16px;height:16px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+}
+
+/* ── PANEL / DRAWER ── */
+.panel-overlay {
+  position:fixed;inset:0;z-index:200;
+  background:rgba(0,0,0,.5);
+  backdrop-filter:blur(4px);
+  display:flex;align-items:flex-end;justify-content:center;
+  animation:fadeIn .2s ease;
+}
+@keyframes fadeIn {from{opacity:0}to{opacity:1}}
+.panel {
+  width:100%;max-width:480px;
+  background:linear-gradient(160deg,var(--leaf-mid),var(--leaf-dark));
+  border:1px solid var(--glass-border);
+  border-radius:28px 28px 0 0;
+  max-height:88vh;overflow-y:auto;
+  padding:0 0 calc(env(safe-area-inset-bottom,0px) + 1rem);
+  animation:slidePanel .3s cubic-bezier(.16,1,.3,1) both;
+  scrollbar-width:none;
+}
+.panel::-webkit-scrollbar { display:none; }
+@keyframes slidePanel {
+  from{transform:translateY(100%)}
+  to{transform:translateY(0)}
+}
+.panel-handle {
+  width:40px;height:4px;background:var(--glass-border);
+  border-radius:2px;margin:1rem auto .2rem;cursor:pointer;
+}
+.panel-header {
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.75rem 1.2rem .5rem;
+  border-bottom:1px solid var(--glass-border);
+  margin-bottom:.75rem;
+}
+.panel-title { font-size:1rem;font-weight:800;color:var(--text-primary); }
+.panel-close {
+  width:30px;height:30px;border-radius:50%;
+  background:var(--glass-white2);border:1px solid var(--glass-border);
+  color:var(--text-secondary);font-size:.9rem;
+  display:flex;align-items:center;justify-content:center;
+  cursor:pointer;transition:all .15s;
+}
+.panel-close:hover { background:rgba(239,68,68,.2);color:#ef4444; }
+.panel-body { padding:0 1.2rem; }
+
+/* Glass card used inside panels */
+.glass-card {
+  background:var(--glass-white);
+  backdrop-filter:blur(12px);
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius-sm);
+  padding:.9rem 1rem;
+  margin-bottom:.65rem;
+}
+.glass-card-title {
+  font-size:.65rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--lemon-vivid);margin-bottom:.6rem;
+}
+
+/* Form elements */
+.form-group { margin-bottom:.7rem; }
+.form-label { font-size:.65rem;font-weight:700;color:var(--text-muted);letter-spacing:.07em;text-transform:uppercase;margin-bottom:.3rem;display:block; }
+.form-input {
+  width:100%;background:var(--glass-white);
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius-sm);
+  padding:.6rem .85rem;
+  color:var(--text-primary);font-family:var(--font);font-size:.85rem;font-weight:600;
+  outline:none;transition:border-color .2s;
+}
+.form-input:focus { border-color:var(--glass-border2);box-shadow:0 0 0 3px rgba(212,232,64,.1); }
+.form-input::placeholder { color:var(--text-muted); }
+.form-select { appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='rgba(240,248,232,0.4)' d='M6 8L0 0h12z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .85rem center; }
+
+/* Action buttons */
+.btn-primary {
+  width:100%;background:var(--lemon-vivid);color:var(--leaf-dark);
+  border:none;border-radius:var(--radius-sm);
+  padding:.7rem;font-family:var(--font);font-size:.85rem;font-weight:900;
+  cursor:pointer;transition:all .15s;letter-spacing:.04em;
+}
+.btn-primary:hover { background:var(--lemon-bright);transform:translateY(-1px); }
+.btn-secondary {
+  width:100%;background:var(--glass-white2);color:var(--text-primary);
+  border:1px solid var(--glass-border);border-radius:var(--radius-sm);
+  padding:.65rem;font-family:var(--font);font-size:.82rem;font-weight:700;
+  cursor:pointer;transition:all .15s;
+}
+.btn-secondary:hover { background:var(--glass-white3); }
+.btn-danger {
+  background:rgba(239,68,68,.15);color:#ef4444;
+  border:1px solid rgba(239,68,68,.3);border-radius:var(--radius-sm);
+  padding:.5rem .9rem;font-family:var(--font);font-size:.75rem;font-weight:700;
+  cursor:pointer;transition:all .15s;
+}
+.btn-danger:hover { background:rgba(239,68,68,.25); }
+
+/* Theme swatches */
+.theme-grid { display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;margin-bottom:.75rem; }
+.theme-swatch {
+  height:52px;border-radius:12px;cursor:pointer;
+  display:flex;align-items:flex-end;justify-content:center;
+  padding-bottom:.3rem;font-size:.55rem;font-weight:700;
+  color:rgba(255,255,255,.7);letter-spacing:.04em;
+  border:2px solid transparent;transition:all .18s;
+}
+.theme-swatch:hover,.theme-swatch.active { border-color:#fff;transform:scale(1.05); }
+.swatch-leaf   { background:linear-gradient(135deg,#1a2e1a,#7ab87a,#d4e840); }
+.swatch-mid    { background:linear-gradient(135deg,#0d0d1a,#2d2d5a,#007AFF); }
+.swatch-amber  { background:linear-gradient(135deg,#1a1000,#4a3200,#FFC107); }
+.swatch-rose   { background:linear-gradient(135deg,#1a0d1a,#5a2d5a,#f43f5e); }
+
+/* Upload zone */
+.upload-zone {
+  border:2px dashed var(--glass-border);
+  border-radius:var(--radius-sm);
+  padding:1.5rem;text-align:center;
+  cursor:pointer;transition:all .2s;
+  background:var(--glass-white);
+}
+.upload-zone:hover,.upload-zone.dragover {
+  border-color:var(--glass-border2);
+  background:rgba(212,232,64,.05);
+}
+.upload-icon { font-size:2rem;margin-bottom:.5rem; }
+.upload-text { font-size:.8rem;font-weight:700;color:var(--text-primary);margin-bottom:.25rem; }
+.upload-sub  { font-size:.68rem;color:var(--text-muted); }
+
+/* Stats row */
+.stats-row { display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-bottom:.75rem; }
+.stat-glass {
+  background:var(--glass-white);
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius-sm);
+  padding:.65rem .5rem;text-align:center;
+}
+.stat-num { font-size:1.3rem;font-weight:900;color:var(--lemon-vivid); }
+.stat-lbl { font-size:.58rem;font-weight:600;color:var(--text-muted);letter-spacing:.06em;text-transform:uppercase; }
+
+/* History list */
+.history-row {
+  background:var(--glass-white);
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius-sm);
+  padding:.6rem .8rem;
+  margin-bottom:.45rem;
+  display:flex;align-items:center;gap:.65rem;
+  cursor:pointer;transition:all .15s;
+}
+.history-row:hover { background:var(--glass-white2);border-color:var(--glass-border2); }
+.h-dot { width:8px;height:8px;border-radius:50%;flex-shrink:0; }
+.h-name { flex:1;font-size:.8rem;font-weight:700;color:var(--text-primary);overflow:hidden;white-space:nowrap;text-overflow:ellipsis; }
+.h-meta { font-size:.62rem;color:var(--text-muted);white-space:nowrap; }
+
+/* Warn/Error toast */
+.toast {
+  position:fixed;top:calc(env(safe-area-inset-top,0px) + 70px);left:50%;transform:translateX(-50%);
+  z-index:500;min-width:240px;max-width:340px;
+  background:rgba(239,68,68,.9);
+  backdrop-filter:blur(12px);
+  border:1px solid rgba(239,68,68,.5);
+  border-radius:var(--radius-sm);
+  padding:.6rem 1rem;
+  display:flex;align-items:center;gap:.5rem;
+  font-size:.78rem;font-weight:700;color:#fff;
+  box-shadow:0 8px 24px rgba(239,68,68,.3);
+  animation:toastIn .3s cubic-bezier(.16,1,.3,1) both;
+}
+.toast.success { background:rgba(74,124,74,.9);border-color:rgba(122,184,122,.5); }
+@keyframes toastIn { from{opacity:0;transform:translate(-50%,-12px)} to{opacity:1;transform:translate(-50%,0)} }
+
+/* File validation table */
+.validation-table { width:100%;font-size:.72rem;border-collapse:collapse;margin:.5rem 0; }
+.validation-table th { color:var(--lemon-vivid);font-weight:700;padding:.3rem .5rem;text-align:left;border-bottom:1px solid var(--glass-border); }
+.validation-table td { padding:.3rem .5rem;border-bottom:1px solid rgba(255,255,255,.05);color:var(--text-secondary); }
+.val-ok   { color:#7ab87a; }
+.val-warn { color:#FF893B; }
+.val-err  { color:#ef4444; }
+
+/* Session chip */
+.session-chip {
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:var(--glass-white2);border:1px solid var(--glass-border);
+  border-radius:20px;padding:.3rem .75rem;
+  font-size:.72rem;font-weight:700;color:var(--text-primary);
+  cursor:pointer;transition:all .15s;margin-bottom:.4rem;margin-right:.3rem;
+}
+.session-chip:hover { border-color:var(--glass-border2);color:var(--lemon-vivid); }
+.session-chip.active { background:rgba(212,232,64,.15);border-color:var(--glass-border2);color:var(--lemon-vivid); }
+
+/* Template download button */
+.template-btn {
+  display:flex;align-items:center;gap:.5rem;
+  background:rgba(212,232,64,.1);border:1px solid var(--glass-border2);
+  color:var(--lemon-vivid);border-radius:var(--radius-sm);
+  padding:.55rem .85rem;font-family:var(--font);font-size:.75rem;font-weight:700;
+  cursor:pointer;transition:all .15s;width:100%;justify-content:center;
+}
+.template-btn:hover { background:rgba(212,232,64,.18); }
+
+/* Page views */
+.page { display:none;height:100%;overflow-y:auto; }
+.page.active { display:flex;flex-direction:column; }
+
+/* Section separator */
+.section-sep {
+  font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--text-muted);padding:.3rem .1rem;margin-bottom:.4rem;
+  display:flex;align-items:center;gap:.5rem;
+}
+.section-sep::after { content:'';flex:1;height:1px;background:var(--glass-border); }
+
+/* Util */
+.mt05 { margin-top:.5rem; }
+.mt1  { margin-top:1rem; }
+.gap4 { display:flex;gap:.4rem; }
+.w100 { width:100%; }
+.text-center { text-align:center; }
+.text-lemon { color:var(--lemon-vivid); }
+.text-muted { color:var(--text-muted); }
+.fw9 { font-weight:900; }
+</style>
+</head>
+<body>
+
+<!-- Background -->
+<div class="bg-mesh"></div>
+<div class="bg-blob blob1"></div>
+<div class="bg-blob blob2"></div>
+
+<!-- ══ SPLASH ══ -->
+<div id="splash">
+  <div class="bg-mesh"></div>
+  <div class="splash-glass">
+    <div class="splash-icon">💊</div>
+    <div class="splash-app-name" id="splashName">PharmaGuard</div>
+    <div class="splash-tagline" id="splashTagline">Pro Scanner</div>
+    <div class="splash-by">By The Complete Pharmacist · Vysakh Chandran</div>
+    <div class="splash-bar-wrap">
+      <div class="splash-bar"><div class="splash-fill" id="splashFill"></div></div>
+      <div class="splash-msg" id="splashMsg">Initialising…</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ APP ══ -->
+<div id="app" style="display:none;max-width:480px;margin:0 auto;height:100%;flex-direction:column;">
+
+  <!-- Header -->
+  <div class="app-header">
+    <div class="header-row">
+      <div class="header-brand">
+        <div class="header-icon-box">💊</div>
+        <div class="header-name-wrap">
+          <div class="header-app-name" id="headerName">PharmaGuard</div>
+          <div class="header-app-sub" id="headerTagline">Pro Scanner</div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div class="session-pill" id="sessionPill" onclick="openPanel('sessionsPanel')">👤 Default</div>
+        <div class="hbtn" onclick="openPanel('settingsPanel')" title="Settings">⚙️</div>
+        <div class="hbtn" onclick="openPanel('dataPanel')" title="Database">🗄️</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scan zone -->
+  <div class="scan-zone">
+    <div class="scan-viewport">
+      <div class="corner-tr"></div>
+      <div class="corner-bl"></div>
+      <div class="scan-line"></div>
+      <div class="scan-center">
+        <div class="scan-status-dot"></div>
+        <div class="scan-idle-text">Ready to scan</div>
+      </div>
+    </div>
+    <div class="scan-input-row">
+      <div class="scan-input-wrap">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="rgba(240,248,232,.5)" stroke-width="2.5" style="flex-shrink:0">
+          <rect x="3" y="3" width="18" height="18" rx="2"/><line x1="8" y1="3" x2="8" y2="21"/><line x1="12" y1="3" x2="12" y2="21"/><line x1="16" y1="3" x2="16" y2="21"/>
+        </svg>
+        <input id="scanField" class="scan-field" placeholder="Scan barcode / GS1 / RMS…" autocomplete="off" autofocus>
+      </div>
+      <button class="scan-go" id="scanGoBtn">SCAN</button>
+    </div>
+  </div>
+
+  <!-- Results zone -->
+  <div class="results-zone" id="resultsZone">
+    <div class="empty-state" id="emptyState">
+      <div class="empty-glass">
+        <div class="empty-icon-wrap">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="rgba(212,232,64,.7)" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2"/><line x1="8" y1="3" x2="8" y2="21"/><line x1="12" y1="3" x2="12" y2="21"/><line x1="16" y1="3" x2="16" y2="21"/>
+          </svg>
+        </div>
+        <div class="empty-title">Ready to scan</div>
+        <div class="empty-sub">Supports GS1-128, EAN-13, GS1 with parentheses, and RMS codes.<br>Import your product CSV to enable lookups.</div>
+        <button class="btn-secondary mt05" onclick="openPanel('dataPanel')" style="margin-top:.75rem">📥 Import Product Database</button>
+      </div>
+    </div>
+    <div id="widgetsContainer"></div>
+  </div>
+
+  <!-- Bottom Nav -->
+  <div class="bottom-nav">
+    <div class="nav-item active" id="nav-scan" onclick="setNav('scan')">
+      <div class="nav-icon">⊡</div>
+      <div class="nav-label">Scanner</div>
+    </div>
+    <div class="nav-item" id="nav-history" onclick="setNav('history')">
+      <div class="nav-icon">📋</div>
+      <div class="nav-label">History</div>
+      <div class="nav-badge" id="histBadge" style="display:none">0</div>
+    </div>
+    <div class="nav-item" id="nav-export" onclick="openPanel('exportPanel')">
+      <div class="nav-icon">📤</div>
+      <div class="nav-label">Export</div>
+    </div>
+    <div class="nav-item" id="nav-db" onclick="openPanel('dataPanel')">
+      <div class="nav-icon">🗄️</div>
+      <div class="nav-label">Database</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ══════ PANELS ══════ -->
+
+<!-- Settings Panel -->
+<div id="settingsPanel" class="panel-overlay" style="display:none" onclick="overlayClose(event,'settingsPanel')">
+  <div class="panel" onclick="e=>e.stopPropagation()">
+    <div class="panel-handle" onclick="closePanel('settingsPanel')"></div>
+    <div class="panel-header">
+      <div class="panel-title">⚙️ Settings</div>
+      <div class="panel-close" onclick="closePanel('settingsPanel')">✕</div>
+    </div>
+    <div class="panel-body">
+
+      <div class="glass-card">
+        <div class="glass-card-title">App Branding</div>
+        <div class="form-group">
+          <label class="form-label">App Name</label>
+          <input class="form-input" id="setAppName" placeholder="PharmaGuard Pro" value="PharmaGuard">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Tagline</label>
+          <input class="form-input" id="setTagline" placeholder="Pro Scanner" value="Pro Scanner">
+        </div>
+        <button class="btn-primary" onclick="saveBranding()">Save Branding</button>
+      </div>
+
+      <div class="glass-card">
+        <div class="glass-card-title">Colour Theme</div>
+        <div class="theme-grid">
+          <div class="theme-swatch swatch-leaf active" data-theme="leaf" onclick="setTheme('leaf',this)">Leaf</div>
+          <div class="theme-swatch swatch-mid" data-theme="midnight" onclick="setTheme('midnight',this)">Night</div>
+          <div class="theme-swatch swatch-amber" data-theme="amber" onclick="setTheme('amber',this)">Amber</div>
+          <div class="theme-swatch swatch-rose" data-theme="rose" onclick="setTheme('rose',this)">Rose</div>
+        </div>
+      </div>
+
+      <div class="glass-card">
+        <div class="glass-card-title">Custom Fields</div>
+        <div id="customFieldsList"></div>
+        <div class="gap4 mt05">
+          <input class="form-input" id="newFieldName" placeholder="Field name (e.g. Location)" style="flex:1">
+          <button class="btn-secondary" onclick="addCustomField()" style="width:auto;padding:.6rem .9rem;white-space:nowrap">+ Add</button>
+        </div>
+      </div>
+
+      <div class="glass-card">
+        <div class="glass-card-title">Expiry Thresholds</div>
+        <div class="form-group">
+          <label class="form-label">Warning threshold (months)</label>
+          <input class="form-input" id="warnMonths" type="number" value="3" min="1" max="12">
+        </div>
+        <div class="form-group">
+          <label class="form-label">OK threshold (months)</label>
+          <input class="form-input" id="okMonths" type="number" value="4" min="1" max="24">
+        </div>
+        <button class="btn-primary" onclick="saveThresholds()">Save Thresholds</button>
+      </div>
+
+      <div class="glass-card">
+        <div class="glass-card-title" style="color:#ef4444">Danger Zone</div>
+        <button class="btn-danger w100" onclick="clearAllData()">🗑 Clear All Scan History</button>
+        <button class="btn-danger w100 mt05" onclick="clearDatabase()">🗑 Clear Product Database</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Sessions Panel -->
+<div id="sessionsPanel" class="panel-overlay" style="display:none" onclick="overlayClose(event,'sessionsPanel')">
+  <div class="panel" onclick="e=>e.stopPropagation()">
+    <div class="panel-handle" onclick="closePanel('sessionsPanel')"></div>
+    <div class="panel-header">
+      <div class="panel-title">👤 Sessions</div>
+      <div class="panel-close" onclick="closePanel('sessionsPanel')">✕</div>
+    </div>
+    <div class="panel-body">
+      <div class="glass-card">
+        <div class="glass-card-title">Active Sessions</div>
+        <div id="sessionsList"></div>
+        <div class="form-group mt05">
+          <label class="form-label">New Session Name</label>
+          <input class="form-input" id="newSessionName" placeholder="e.g. Morning Shift, Pharmacy 2…">
+        </div>
+        <button class="btn-primary" onclick="addSession()">+ Create Session</button>
+      </div>
+      <div class="glass-card">
+        <div class="glass-card-title">Session Stats</div>
+        <div class="stats-row" id="sessionStats">
+          <div class="stat-glass"><div class="stat-num" id="ss-total">0</div><div class="stat-lbl">Scanned</div></div>
+          <div class="stat-glass"><div class="stat-num" id="ss-found">0</div><div class="stat-lbl">Found</div></div>
+          <div class="stat-glass"><div class="stat-num" id="ss-miss">0</div><div class="stat-lbl">Not Found</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Data / Import Panel -->
+<div id="dataPanel" class="panel-overlay" style="display:none" onclick="overlayClose(event,'dataPanel')">
+  <div class="panel" onclick="e=>e.stopPropagation()">
+    <div class="panel-handle" onclick="closePanel('dataPanel')"></div>
+    <div class="panel-header">
+      <div class="panel-title">🗄️ Product Database</div>
+      <div class="panel-close" onclick="closePanel('dataPanel')">✕</div>
+    </div>
+    <div class="panel-body">
+
+      <div class="glass-card">
+        <div class="glass-card-title">Database Status</div>
+        <div class="stats-row">
+          <div class="stat-glass"><div class="stat-num" id="db-count">0</div><div class="stat-lbl">Products</div></div>
+          <div class="stat-glass"><div class="stat-num" id="db-fields">0</div><div class="stat-lbl">Fields</div></div>
+          <div class="stat-glass"><div class="stat-num" id="db-last">–</div><div class="stat-lbl">Last Import</div></div>
+        </div>
+      </div>
+
+      <div class="glass-card">
+        <div class="glass-card-title">📄 Template</div>
+        <div style="font-size:.72rem;color:var(--text-muted);margin-bottom:.65rem;line-height:1.7">
+          Required columns: <span style="color:var(--lemon-vivid)">Barcode</span>, <span style="color:var(--lemon-vivid)">GTIN</span>, <span style="color:var(--lemon-vivid)">RMS</span>, <span style="color:var(--lemon-vivid)">Description</span>, <span style="color:var(--lemon-vivid)">Brand</span>, <span style="color:var(--lemon-vivid)">Supplier</span>.<br>
+          Optional: Task Owner, Policy, Expiry, Batch + any custom fields.
+        </div>
+        <button class="template-btn" onclick="downloadTemplate()">⬇ Download CSV Template</button>
+      </div>
+
+      <div class="glass-card">
+        <div class="glass-card-title">📥 Import CSV / Excel</div>
+        <div class="upload-zone" id="uploadZone" onclick="document.getElementById('fileInput').click()">
+          <div class="upload-icon">📂</div>
+          <div class="upload-text">Tap to choose file</div>
+          <div class="upload-sub">.csv or .xlsx — drag & drop supported</div>
+        </div>
+        <input type="file" id="fileInput" accept=".csv,.xlsx,.xls" style="display:none">
+
+        <!-- Validation preview -->
+        <div id="validationArea" style="display:none;margin-top:.75rem">
+          <div class="glass-card-title">File Preview & Validation</div>
+          <div id="validationContent"></div>
+          <div class="gap4 mt05">
+            <button class="btn-primary" id="importReplaceBtn" onclick="confirmImport('replace')" style="flex:1">↩ Replace Database</button>
+            <button class="btn-secondary" id="importAppendBtn" onclick="confirmImport('append')" style="flex:1">＋ Append to Database</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Export Panel -->
+<div id="exportPanel" class="panel-overlay" style="display:none" onclick="overlayClose(event,'exportPanel')">
+  <div class="panel" onclick="e=>e.stopPropagation()">
+    <div class="panel-handle" onclick="closePanel('exportPanel')"></div>
+    <div class="panel-header">
+      <div class="panel-title">📤 Export Data</div>
+      <div class="panel-close" onclick="closePanel('exportPanel')">✕</div>
+    </div>
+    <div class="panel-body">
+      <div class="glass-card">
+        <div class="glass-card-title">Export Scanned History</div>
+        <div class="form-group">
+          <label class="form-label">Session</label>
+          <select class="form-input form-select" id="exportSession">
+            <option value="all">All Sessions</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Format</label>
+          <select class="form-input form-select" id="exportFormat">
+            <option value="csv">CSV</option>
+            <option value="json">JSON</option>
+          </select>
+        </div>
+        <button class="btn-primary" onclick="exportData()">⬇ Download Export</button>
+      </div>
+      <div class="glass-card">
+        <div class="glass-card-title">Export Stats</div>
+        <div class="stats-row">
+          <div class="stat-glass"><div class="stat-num" id="exp-total">0</div><div class="stat-lbl">Total Scans</div></div>
+          <div class="stat-glass"><div class="stat-num" id="exp-ok">0</div><div class="stat-lbl">Valid</div></div>
+          <div class="stat-glass"><div class="stat-num" id="exp-miss">0</div><div class="stat-lbl">Not Found</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- History Panel -->
+<div id="historyPanel" class="panel-overlay" style="display:none" onclick="overlayClose(event,'historyPanel')">
+  <div class="panel" onclick="e=>e.stopPropagation()">
+    <div class="panel-handle" onclick="closePanel('historyPanel')"></div>
+    <div class="panel-header">
+      <div class="panel-title">📋 Scan History</div>
+      <div class="panel-close" onclick="closePanel('historyPanel')">✕</div>
+    </div>
+    <div class="panel-body">
+      <div id="historyList"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ SCRIPTS ══ -->
+<script>
+/* ════════════════════════════════════════════
+   PHARMAGUARD PRO — Core Logic
+   GS1 Parser, DB, Scan, Sessions, Export
+════════════════════════════════════════════ */
+
+// ── STATE ──────────────────────────────────
+const STATE = {
+  db: [],           // product database
+  scans: [],        // all scan records
+  sessions: ['Default'],
+  currentSession: 'Default',
+  settings: {
+    appName: 'PharmaGuard',
+    tagline: 'Pro Scanner',
+    theme: 'leaf',
+    warnMonths: 3,
+    okMonths: 4,
+    customFields: []
+  },
+  pendingFile: null
+};
+
+const STORE_KEY = 'pharmaguard_v1';
+
+// ── PERSIST ────────────────────────────────
+function save() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(STATE)); } catch(e){}
+}
+function load() {
+  try {
+    const d = localStorage.getItem(STORE_KEY);
+    if (d) {
+      const p = JSON.parse(d);
+      Object.assign(STATE, p);
+    }
+  } catch(e){}
+}
+
+// ── GS1 PARSER ─────────────────────────────
+const AI_DEF = {
+  '00':{n:'sscc',l:18,f:true},
+  '01':{n:'gtin',l:14,f:true},
+  '10':{n:'batch',l:20,f:false},
+  '17':{n:'expiry',l:6,f:true},
+  '21':{n:'serial',l:20,f:false},
+  '30':{n:'qty',l:8,f:false},
+  '310':{n:'weight',l:6,f:true},
+  '91':{n:'internal',l:30,f:false},
+};
+
+function applyAI(res, ai, raw) {
+  const d = AI_DEF[ai]; if (!d) return;
+  const v = raw.replace(/[\x1d\n\r]/g,'').trim();
+  if (d.n==='gtin') res.gtin = v;
+  else if (d.n==='batch') res.batch = v;
+  else if (d.n==='qty') res.qty = v;
+  else if (d.n==='expiry') { const e = fmtExpiry(v); res.expiryRaw = v; if(e) { res.expiry=e.disp; res.expiryDate=e.date; } }
+  else if (!res[d.n]) res[d.n] = v;
+}
+
+function fmtExpiry(raw) {
+  if (!raw || raw.length < 6) return null;
+  const yy = parseInt(raw.slice(0,2)), mm = raw.slice(2,4), dd = raw.slice(4,6);
+  const yr = yy > 50 ? 1900+yy : 2000+yy;
+  const day = dd==='00'?'28':dd;
+  const date = new Date(yr, parseInt(mm)-1, parseInt(day));
+  return { disp: `${mm}/${yr}`, date };
+}
+
+function parseSegment(seg, res) {
+  let pos = 0;
+  while (pos < seg.length) {
+    let hit = false;
+    for (const al of [3,2]) {
+      if (pos+al > seg.length) continue;
+      const ai = seg.slice(pos, pos+al);
+      const d = AI_DEF[ai]; if (!d) continue;
+      if (d.f) {
+        const end = pos+al+d.l;
+        if (end <= seg.length) { applyAI(res, ai, seg.slice(pos+al,end)); pos=end; hit=true; break; }
+      } else {
+        applyAI(res, ai, seg.slice(pos+al, pos+al+d.l));
+        pos = seg.length; hit=true; break;
+      }
+    }
+    if (!hit) break;
+  }
+}
+
+function parseGS1(raw) {
+  if (!raw?.trim()) return {};
+  const res = {}, s = raw.trim();
+  // Parenthesised: (01)12345...
+  if (/\(\d{2,3}\)/.test(s)) {
+    const re = /\((\d{2,3})\)([^(]*)/g; let m;
+    while ((m=re.exec(s))!==null) applyAI(res, m[1], m[2]);
+    return res;
+  }
+  // GS1 with FNC1 separators
+  if (s.includes('\x1d')) {
+    s.split('\x1d').filter(Boolean).forEach(g=>parseSegment(g,res));
+    return Object.keys(res).length ? res : { rmsEntry: s.replace(/\x1d/g,'') };
+  }
+  // Raw segment
+  parseSegment(s, res);
+  if (Object.keys(res).length) return res;
+  const c = s.replace(/\s/g,'');
+  if (/^\d{14}$/.test(c)) return { gtin:c };
+  if (/^\d{13}$/.test(c)) return { gtin:'0'+c };
+  if (/^\d{8,12}$/.test(c)) return { gtin:c };
+  return { rmsEntry: c };
+}
+
+// ── MATCHING ENGINE ─────────────────────────
+const norm = s => (s||'').toString().replace(/^0+/,'').trim().toLowerCase() || (s||'').toString().toLowerCase();
+
+function fuzzyScore(a, b) {
+  a = (a||'').toLowerCase(); b = (b||'').toLowerCase();
+  if (a===b) return 1;
+  if (!a||!b) return 0;
+  let matches=0;
+  for (let i=0; i<Math.min(a.length,b.length); i++) { if(a[i]===b[i]) matches++; }
+  return matches / Math.max(a.length, b.length);
+}
+
+function lookupProduct(parsed) {
+  if (!STATE.db.length) return null;
+  const { gtin, rmsEntry } = parsed;
+
+  // Exact GTIN match first
+  if (gtin) {
+    const ng = norm(gtin);
+    const exact = STATE.db.find(p =>
+      norm(p.Barcode)===ng || norm(p.GTIN||p.gtin)===ng
+    );
+    if (exact) return exact;
+  }
+
+  // RMS exact
+  if (rmsEntry) {
+    const nr = rmsEntry.toUpperCase();
+    const rmsMatch = STATE.db.find(p => (p.RMS||'').toUpperCase()===nr);
+    if (rmsMatch) return rmsMatch;
+  }
+
+  // Fuzzy fallback (85% threshold)
+  const query = norm(gtin || rmsEntry || '');
+  if (!query) return null;
+  let best=null, bestScore=0;
+  for (const p of STATE.db) {
+    const scores = [
+      fuzzyScore(query, norm(p.Barcode)),
+      fuzzyScore(query, norm(p.GTIN||p.gtin)),
+      fuzzyScore(query, norm(p.RMS)),
+    ];
+    const s = Math.max(...scores);
+    if (s > bestScore) { bestScore=s; best=p; }
+  }
+  return bestScore >= 0.85 ? best : null;
+}
+
+// ── EXPIRY STATUS ───────────────────────────
+function expiryStatus(expiryDate) {
+  if (!expiryDate) return 'unknown';
+  const now = new Date();
+  const diffMs = expiryDate - now;
+  const diffMonths = diffMs / (1000*60*60*24*30.44);
+  const w = parseInt(STATE.settings.warnMonths)||3;
+  const o = parseInt(STATE.settings.okMonths)||4;
+  if (diffMs < 0) return 'expired';
+  if (diffMonths <= w) return 'soon';
+  if (diffMonths <= o) return 'warn';
+  return 'ok';
+}
+
+// ── SCAN PROCESSING ─────────────────────────
+function processScan(raw) {
+  const v = (raw||'').trim(); if (!v) return;
+  const parsed = parseGS1(v);
+  const product = lookupProduct(parsed);
+  const rec = {
+    id: Date.now(),
+    ts: Date.now(),
+    session: STATE.currentSession,
+    raw: v,
+    parsed,
+    product: product ? {...product} : null,
+    qty: parsed.qty||'1',
+    customData: {}
+  };
+  // Copy custom fields
+  STATE.settings.customFields.forEach(f => { rec.customData[f] = ''; });
+  STATE.scans.unshift(rec);
+  save();
+  renderWidget(rec);
+  updateBadge();
+  updateSessionStats();
+  document.getElementById('scanField').value='';
+  document.getElementById('emptyState').style.display='none';
+  document.getElementById('scanField').focus();
+}
+
+// ── WIDGET RENDERING ────────────────────────
+function getWidgetClass(rec) {
+  if (!rec.product) return 'widget-unknown';
+  const status = expiryStatus(rec.parsed.expiryDate ? new Date(rec.parsed.expiryDate) : null);
+  if (status==='expired') return 'widget-danger';
+  if (status==='soon' || status==='warn') return 'widget-warn';
+  return 'widget-ok';
+}
+
+function renderWidget(rec, prepend=true) {
+  const container = document.getElementById('widgetsContainer');
+  const el = document.createElement('div');
+  el.className = `scan-widget ${getWidgetClass(rec)}`;
+  el.id = `widget-${rec.id}`;
+  el.innerHTML = buildWidgetHTML(rec);
+  if (prepend) container.insertBefore(el, container.firstChild);
+  else container.appendChild(el);
+}
+
+function buildWidgetHTML(rec) {
+  const p = rec.product;
+  const name = p ? (p.Description||p.Name||p.description||'Unknown Product') : '⚠ Product not in database';
+  const expStatus = expiryStatus(rec.parsed.expiryDate ? new Date(rec.parsed.expiryDate) : null);
+  const expText = rec.parsed.expiry || 'Not scanned';
+  const batchText = rec.parsed.batch || 'Not scanned';
+
+  const dotClass = expStatus==='expired'?'red':expStatus==='soon'||expStatus==='warn'?'orange':'green';
+  const expBadgeClass = expStatus==='expired'?'expired':expStatus==='soon'||expStatus==='warn'?'soon':'ok';
+  const expLabel = expStatus==='expired'?'⚠ EXPIRED':expStatus==='soon'?'⚠ EXPIRING SOON':expText;
+
+  const customFieldsHTML = STATE.settings.customFields.map(f => `
+    <div class="wf"><div class="wf-lbl">${f}</div><div class="wf-val">${rec.customData[f]||'–'}</div></div>
+  `).join('');
+
+  const editFieldsHTML = STATE.settings.customFields.map(f => `
+    <div class="we-group">
+      <label>${f}</label>
+      <input value="${rec.customData[f]||''}" id="wecf-${rec.id}-${f.replace(/\s/g,'_')}">
+    </div>
+  `).join('');
+
+  return `
+    <div class="widget-inner">
+      <div class="widget-name ${p?'':'not-found'}">${name}</div>
+      <div class="widget-subheader">
+        <div class="exp-badge ${expBadgeClass}">
+          <div class="badge-dot ${dotClass}"></div>
+          EXP ${expLabel}
+        </div>
+        <div class="batch-badge">
+          <div class="badge-dot" style="background:rgba(255,255,255,.5)"></div>
+          BATCH ${batchText}
+        </div>
+      </div>
+      <div class="widget-fields">
+        <div class="wf"><div class="wf-lbl">Barcode</div><div class="wf-val">${p?.Barcode||rec.parsed.gtin||rec.parsed.rmsEntry||'–'}</div></div>
+        <div class="wf"><div class="wf-lbl">RMS Code</div><div class="wf-val">${p?.RMS||'–'}</div></div>
+        <div class="wf"><div class="wf-lbl">Brand</div><div class="wf-val">${p?.Brand||'–'}</div></div>
+        <div class="wf"><div class="wf-lbl">Supplier</div><div class="wf-val">${p?.Supplier||'–'}</div></div>
+        <div class="wf"><div class="wf-lbl">Task Owner</div><div class="wf-val">${p?.['Task Owner']||p?.TaskOwner||'–'}</div></div>
+        <div class="wf"><div class="wf-lbl">Policy</div><div class="wf-val">${p?.Policy||'–'}</div></div>
+        <div class="wf"><div class="wf-lbl">QTY</div><div class="wf-val" id="wqty-${rec.id}">${rec.qty||'1'}</div></div>
+        <div class="wf"><div class="wf-lbl">Session</div><div class="wf-val">${rec.session}</div></div>
+        ${customFieldsHTML}
+      </div>
+    </div>
+    <div class="widget-actions">
+      <button class="wa-btn" onclick="toggleWidgetEdit(${rec.id},this)">✏ Edit</button>
+      <button class="wa-btn" onclick="removeWidget(${rec.id})">✕ Remove</button>
+      <button class="wa-btn" style="font-size:.58rem">${new Date(rec.ts).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})}</button>
+    </div>
+    <div class="widget-edit" id="wedit-${rec.id}" style="display:none">
+      <div class="we-group">
+        <label>Expiry (MM/YYYY)</label>
+        <input id="wexp-${rec.id}" value="${rec.parsed.expiry||''}" placeholder="MM/YYYY">
+      </div>
+      <div class="we-group">
+        <label>Batch</label>
+        <input id="wbatch-${rec.id}" value="${rec.parsed.batch||''}" placeholder="Batch number">
+      </div>
+      <div class="we-group">
+        <label>QTY</label>
+        <input id="wqtyf-${rec.id}" value="${rec.qty||'1'}">
+      </div>
+      <div class="we-group">
+        <label>Price (AED)</label>
+        <input id="wprice-${rec.id}" value="${rec.price||''}">
+      </div>
+      ${editFieldsHTML}
+      <button class="we-save-btn" onclick="saveWidgetEdit(${rec.id})">✓ Save Changes</button>
+    </div>
+  `;
+}
+
+function toggleWidgetEdit(id, btn) {
+  const editDiv = document.getElementById(`wedit-${id}`);
+  const isOpen = editDiv.style.display !== 'none';
+  editDiv.style.display = isOpen ? 'none' : 'grid';
+  btn.textContent = isOpen ? '✏ Edit' : '✕ Close';
+  btn.classList.toggle('edit-active', !isOpen);
+}
+
+function saveWidgetEdit(id) {
+  const rec = STATE.scans.find(s=>s.id===id); if (!rec) return;
+  const exp = document.getElementById(`wexp-${id}`)?.value||'';
+  const batch = document.getElementById(`wbatch-${id}`)?.value||'';
+  const qty = document.getElementById(`wqtyf-${id}`)?.value||'1';
+  const price = document.getElementById(`wprice-${id}`)?.value||'';
+  rec.parsed.expiry = exp; rec.parsed.batch = batch;
+  rec.qty = qty; rec.price = price;
+  // Parse expiry date
+  if (exp) {
+    const parts = exp.split('/');
+    if (parts.length===2) {
+      const mm=parseInt(parts[0])-1, yy=parseInt(parts[1]);
+      if (!isNaN(mm)&&!isNaN(yy)) rec.parsed.expiryDate = new Date(yy,mm,28);
+    }
+  }
+  // Custom fields
+  STATE.settings.customFields.forEach(f => {
+    const el = document.getElementById(`wecf-${id}-${f.replace(/\s/g,'_')}`);
+    if (el) rec.customData[f] = el.value;
+  });
+  save();
+  // Rebuild widget
+  const el = document.getElementById(`widget-${id}`);
+  if (el) { el.className=`scan-widget ${getWidgetClass(rec)}`; el.innerHTML=buildWidgetHTML(rec); }
+  showToast('Changes saved','success');
+}
+
+function removeWidget(id) {
+  STATE.scans = STATE.scans.filter(s=>s.id!==id);
+  const el = document.getElementById(`widget-${id}`);
+  if (el) el.remove();
+  save(); updateBadge(); updateSessionStats();
+  if (!STATE.scans.length) document.getElementById('emptyState').style.display='';
+}
+
+// ── FILE IMPORT ─────────────────────────────
+function parseCSV(text) {
+  const lines = text.split('\n').filter(l=>l.trim());
+  if (!lines.length) return [];
+  const headers = lines[0].split(',').map(h=>h.trim().replace(/^"|"$/g,''));
+  const rows = [];
+  for (let i=1; i<lines.length; i++) {
+    const vals = smartCSVSplit(lines[i]);
+    if (vals.every(v=>!v.trim())) continue;
+    const obj = {};
+    headers.forEach((h,j)=>{ obj[h] = (vals[j]||'').trim().replace(/^"|"$/g,''); });
+    rows.push(obj);
+  }
+  return rows;
+}
+
+function smartCSVSplit(line) {
+  const res=[]; let cur='', inQ=false;
+  for (let i=0; i<line.length; i++) {
+    if (line[i]==='"') { inQ=!inQ; continue; }
+    if (line[i]===',' && !inQ) { res.push(cur); cur=''; continue; }
+    cur+=line[i];
+  }
+  res.push(cur);
+  return res;
+}
+
+function validateFile(rows) {
+  const required = ['Barcode','Description'];
+  const headers = rows.length ? Object.keys(rows[0]) : [];
+  const checks = [];
+  required.forEach(r => {
+    const found = headers.some(h=>h.toLowerCase()===r.toLowerCase()||h.toLowerCase().includes(r.toLowerCase()));
+    checks.push({ col:r, status: found?'ok':'warn', msg: found?'Found':'Not found — will be blank' });
+  });
+  ['GTIN','RMS','Brand','Supplier','Task Owner','Policy'].forEach(c => {
+    const found = headers.some(h=>h.toLowerCase()===c.toLowerCase()||h.toLowerCase().includes(c.toLowerCase().replace(' ','_')));
+    checks.push({ col:c, status:found?'ok':'warn', msg:found?'Found':'Optional — not detected' });
+  });
+  return { headers, rows: rows.length, checks };
+}
+
+function showValidation(rows) {
+  STATE.pendingFile = rows;
+  const v = validateFile(rows);
+  const errCount = v.checks.filter(c=>c.status==='err').length;
+  const warnCount = v.checks.filter(c=>c.status==='warn').length;
+
+  let html = `<div style="font-size:.72rem;color:var(--text-muted);margin-bottom:.6rem">
+    <b style="color:var(--text-primary)">${v.rows} rows</b> detected · 
+    <b style="color:var(--text-primary)">${v.headers.length} columns</b> · 
+    <span style="color:${errCount?'#ef4444':warnCount?'#FF893B':'#7ab87a'}">${errCount} errors · ${warnCount} warnings</span>
+  </div>`;
+
+  html += `<table class="validation-table"><tr><th>Column</th><th>Status</th></tr>`;
+  v.checks.forEach(c => {
+    html += `<tr><td>${c.col}</td><td class="val-${c.status}">${c.status==='ok'?'✓':c.status==='warn'?'⚠':'✗'} ${c.msg}</td></tr>`;
+  });
+  html += `</table>`;
+  html += `<div style="font-size:.68rem;color:var(--text-muted);margin-top:.4rem">Preview: first row → ${JSON.stringify(rows[0]||{}).slice(0,120)}…</div>`;
+
+  document.getElementById('validationContent').innerHTML = html;
+  document.getElementById('validationArea').style.display='';
+}
+
+function confirmImport(mode) {
+  if (!STATE.pendingFile) return;
+  const rows = STATE.pendingFile;
+  // Normalise headers
+  const normalised = rows.map(r => {
+    const n={};
+    Object.keys(r).forEach(k=>{
+      const nk = k.trim();
+      n[nk]=r[k];
+      // Alias mapping
+      const kl=nk.toLowerCase();
+      if(kl.includes('barcode')&&!n.Barcode) n.Barcode=r[k];
+      if((kl==='gtin'||kl.includes('gtin'))&&!n.GTIN) n.GTIN=r[k];
+      if(kl==='rms'&&!n.RMS) n.RMS=r[k];
+      if(kl.includes('desc')&&!n.Description) n.Description=r[k];
+      if(kl.includes('brand')&&!n.Brand) n.Brand=r[k];
+      if(kl.includes('supplier')&&!n.Supplier) n.Supplier=r[k];
+    });
+    return n;
+  });
+
+  if (mode==='replace') {
+    STATE.db = normalised;
+    showToast(`✓ Replaced — ${normalised.length} products loaded`,'success');
+  } else {
+    STATE.db = [...STATE.db, ...normalised];
+    showToast(`✓ Appended — ${normalised.length} new products added`,'success');
+  }
+
+  save();
+  document.getElementById('validationArea').style.display='none';
+  STATE.pendingFile=null;
+  updateDBStats();
+  closePanel('dataPanel');
+}
+
+// ── FILE INPUT HANDLER ──────────────────────
+document.getElementById('fileInput').addEventListener('change', function(e) {
+  const file = e.target.files[0]; if (!file) return;
+  const reader = new FileReader();
+  reader.onload = ev => {
+    try {
+      let rows;
+      if (file.name.endsWith('.csv')) {
+        rows = parseCSV(ev.target.result);
+      } else {
+        // Basic XLSX parser using SheetJS if available, else fallback
+        showToast('📄 CSV is recommended. Try saving as CSV from Excel.','');
+        // Attempt basic parse anyway
+        rows = parseCSV(ev.target.result);
+      }
+      if (!rows.length) { showToast('No data found in file',''); return; }
+      showValidation(rows);
+    } catch(err) { showToast('Error reading file: '+err.message,''); }
+  };
+  reader.readAsText(file);
+  this.value='';
+});
+
+// Drag & drop
+const uz = document.getElementById('uploadZone');
+['dragover','dragleave','drop'].forEach(ev => {
+  uz.addEventListener(ev, e => {
+    e.preventDefault();
+    if (ev==='dragover') uz.classList.add('dragover');
+    else if (ev==='dragleave') uz.classList.remove('dragover');
+    else {
+      uz.classList.remove('dragover');
+      const file = e.dataTransfer.files[0];
+      if (file) { const dt=new DataTransfer(); dt.items.add(file); document.getElementById('fileInput').files=dt.files; document.getElementById('fileInput').dispatchEvent(new Event('change')); }
+    }
+  });
+});
+
+// ── TEMPLATE DOWNLOAD ───────────────────────
+function downloadTemplate() {
+  const cols = ['Barcode','GTIN','RMS','Description','Brand','Supplier','Task Owner','Policy'];
+  const sample = ['4008500109427','04008500109427','DRM-001','BEPANTHEN OINTMENT 30G','BEPANTHEN','Bayer Consumer Health','Pharmacy Team','Returnable'];
+  const csv = [cols.join(','), sample.join(',')].join('\n');
+  const blob = new Blob([csv], {type:'text/csv'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'pharmaguard_template.csv';
+  a.click();
+  showToast('Template downloaded','success');
+}
+
+// ── EXPORT ──────────────────────────────────
+function exportData() {
+  const session = document.getElementById('exportSession').value;
+  const format = document.getElementById('exportFormat').value;
+  let data = session==='all' ? STATE.scans : STATE.scans.filter(s=>s.session===session);
+
+  if (format==='json') {
+    const blob = new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+    const a = document.createElement('a'); a.href=URL.createObjectURL(blob);
+    a.download=`pharmaguard_export_${Date.now()}.json`; a.click();
+  } else {
+    const customCols = STATE.settings.customFields;
+    const headers = ['Date','Time','Session','Barcode','GTIN','RMS','Description','Brand','Supplier','Expiry','Batch','QTY','Price','Found',...customCols];
+    const rows = data.map(r=>{
+      const p=r.product||{};
+      const dt=new Date(r.ts);
+      const base=[
+        dt.toLocaleDateString(),dt.toLocaleTimeString(),r.session,
+        p.Barcode||r.parsed.gtin||'',p.GTIN||r.parsed.gtin||'',p.RMS||r.parsed.rmsEntry||'',
+        p.Description||'',p.Brand||'',p.Supplier||'',
+        r.parsed.expiry||'',r.parsed.batch||'',r.qty||'1',r.price||'',
+        r.product?'Yes':'No'
+      ];
+      const custom=customCols.map(f=>r.customData?.[f]||'');
+      return [...base,...custom].map(v=>`"${(v||'').toString().replace(/"/g,'""')}"`).join(',');
+    });
+    const csv=[headers.join(','),...rows].join('\n');
+    const blob=new Blob([csv],{type:'text/csv'});
+    const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+    a.download=`pharmaguard_export_${Date.now()}.csv`; a.click();
+  }
+  showToast('Export downloaded','success');
+}
+
+// ── SESSIONS ────────────────────────────────
+function renderSessions() {
+  const list = document.getElementById('sessionsList');
+  list.innerHTML = STATE.sessions.map(s=>`
+    <div class="session-chip ${s===STATE.currentSession?'active':''}" onclick="switchSession('${s}')">
+      ${s===STATE.currentSession?'✓ ':''} ${s}
+    </div>
+  `).join('');
+  // Update export select
+  const sel = document.getElementById('exportSession');
+  sel.innerHTML = '<option value="all">All Sessions</option>' +
+    STATE.sessions.map(s=>`<option value="${s}">${s}</option>`).join('');
+  updateSessionPill();
+}
+
+function switchSession(name) {
+  STATE.currentSession = name;
+  save(); renderSessions(); updateSessionStats();
+}
+
+function addSession() {
+  const n = document.getElementById('newSessionName').value.trim();
+  if (!n) return;
+  if (!STATE.sessions.includes(n)) STATE.sessions.push(n);
+  STATE.currentSession = n;
+  document.getElementById('newSessionName').value='';
+  save(); renderSessions(); updateSessionStats();
+}
+
+function updateSessionPill() {
+  document.getElementById('sessionPill').textContent = '👤 '+STATE.currentSession;
+}
+
+function updateSessionStats() {
+  const scans = STATE.scans.filter(s=>s.session===STATE.currentSession);
+  document.getElementById('ss-total').textContent = scans.length;
+  document.getElementById('ss-found').textContent = scans.filter(s=>s.product).length;
+  document.getElementById('ss-miss').textContent = scans.filter(s=>!s.product).length;
+  // export stats
+  document.getElementById('exp-total').textContent = STATE.scans.length;
+  document.getElementById('exp-ok').textContent = STATE.scans.filter(s=>s.product).length;
+  document.getElementById('exp-miss').textContent = STATE.scans.filter(s=>!s.product).length;
+}
+
+// ── SETTINGS ────────────────────────────────
+function saveBranding() {
+  const name = document.getElementById('setAppName').value.trim()||'PharmaGuard';
+  const tag  = document.getElementById('setTagline').value.trim()||'Pro Scanner';
+  STATE.settings.appName = name; STATE.settings.tagline = tag;
+  applyBranding(); save();
+  showToast('Branding saved','success');
+}
+
+function applyBranding() {
+  const n=STATE.settings.appName, t=STATE.settings.tagline;
+  document.getElementById('headerName').textContent = n;
+  document.getElementById('headerTagline').textContent = t;
+  document.getElementById('splashName').textContent = n;
+  document.getElementById('splashTagline').textContent = t;
+  document.title = n;
+}
+
+function setTheme(theme, el) {
+  document.querySelectorAll('.theme-swatch').forEach(s=>s.classList.remove('active'));
+  el.classList.add('active');
+  document.documentElement.setAttribute('data-theme', theme==='leaf'?'':theme);
+  STATE.settings.theme = theme; save();
+}
+
+function saveThresholds() {
+  STATE.settings.warnMonths = parseInt(document.getElementById('warnMonths').value)||3;
+  STATE.settings.okMonths   = parseInt(document.getElementById('okMonths').value)||4;
+  save(); showToast('Thresholds saved','success');
+}
+
+function renderCustomFields() {
+  const list = document.getElementById('customFieldsList');
+  list.innerHTML = STATE.settings.customFields.map((f,i)=>`
+    <div style="display:flex;align-items:center;gap:.5rem;margin-bottom:.35rem">
+      <div style="flex:1;font-size:.8rem;font-weight:600;color:var(--text-primary)">${f}</div>
+      <button onclick="removeCustomField(${i})" style="background:none;border:none;color:#ef4444;cursor:pointer;font-size:.8rem">✕</button>
+    </div>
+  `).join('');
+}
+
+function addCustomField() {
+  const n = document.getElementById('newFieldName').value.trim(); if(!n) return;
+  if (!STATE.settings.customFields.includes(n)) { STATE.settings.customFields.push(n); save(); }
+  document.getElementById('newFieldName').value='';
+  renderCustomFields();
+  showToast(`Field "${n}" added`,'success');
+}
+
+function removeCustomField(i) {
+  STATE.settings.customFields.splice(i,1); save(); renderCustomFields();
+}
+
+function clearAllData() {
+  if (!confirm('Clear all scan history?')) return;
+  STATE.scans=[]; save();
+  document.getElementById('widgetsContainer').innerHTML='';
+  document.getElementById('emptyState').style.display='';
+  updateBadge(); updateSessionStats();
+  closePanel('settingsPanel');
+  showToast('History cleared','success');
+}
+
+function clearDatabase() {
+  if (!confirm('Clear the entire product database?')) return;
+  STATE.db=[]; save(); updateDBStats();
+  closePanel('settingsPanel');
+  showToast('Database cleared','success');
+}
+
+// ── DB STATS ────────────────────────────────
+function updateDBStats() {
+  document.getElementById('db-count').textContent = STATE.db.length.toLocaleString();
+  document.getElementById('db-fields').textContent = STATE.db.length ? Object.keys(STATE.db[0]).length : 0;
+  document.getElementById('db-last').textContent = STATE.db.length ? 'Today' : '–';
+}
+
+// ── HISTORY ─────────────────────────────────
+function renderHistory() {
+  const list = document.getElementById('historyList');
+  if (!STATE.scans.length) {
+    list.innerHTML='<div class="empty-state" style="padding:1.5rem 0"><div class="empty-glass"><div class="empty-title">No scan history yet</div></div></div>';
+    return;
+  }
+  list.innerHTML = STATE.scans.slice(0,100).map(r=>`
+    <div class="history-row" onclick="showHistoryDetail(${r.id})">
+      <div class="h-dot" style="background:${r.product?'var(--lemon-vivid)':'#ef4444'}"></div>
+      <div class="h-name">${r.product?(r.product.Description||r.product.Name||'Unknown'):(r.parsed.gtin||r.parsed.rmsEntry||r.raw)}</div>
+      <div class="h-meta">${new Date(r.ts).toLocaleDateString()} ${new Date(r.ts).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})} · ${r.session}</div>
+    </div>
+  `).join('');
+}
+
+function showHistoryDetail(id) {
+  const rec = STATE.scans.find(s=>s.id===id); if(!rec) return;
+  closePanel('historyPanel');
+  // Scroll to widget or re-render it on top
+  const el = document.getElementById(`widget-${id}`);
+  if (el) el.scrollIntoView({behavior:'smooth',block:'center'});
+  else { renderWidget(rec, true); }
+}
+
+// ── BADGE ────────────────────────────────────
+function updateBadge() {
+  const b = document.getElementById('histBadge');
+  const n = STATE.scans.length;
+  b.textContent = n>99?'99+':n;
+  b.style.display = n?'flex':'none';
+}
+
+// ── PANELS ───────────────────────────────────
+function openPanel(id) {
+  if(id==='sessionsPanel') { renderSessions(); updateSessionStats(); }
+  if(id==='dataPanel') updateDBStats();
+  if(id==='historyPanel') renderHistory();
+  if(id==='settingsPanel') {
+    document.getElementById('setAppName').value=STATE.settings.appName;
+    document.getElementById('setTagline').value=STATE.settings.tagline;
+    document.getElementById('warnMonths').value=STATE.settings.warnMonths;
+    document.getElementById('okMonths').value=STATE.settings.okMonths;
+    renderCustomFields();
+  }
+  document.getElementById(id).style.display='flex';
+}
+function closePanel(id) { document.getElementById(id).style.display='none'; }
+function overlayClose(e, id) { if(e.target===document.getElementById(id)) closePanel(id); }
+
+// ── TOAST ─────────────────────────────────────
+let toastTimer;
+function showToast(msg, type='') {
+  const existing = document.querySelector('.toast');
+  if(existing) existing.remove();
+  clearTimeout(toastTimer);
+  const t = document.createElement('div');
+  t.className = 'toast'+(type==='success'?' success':'');
+  t.textContent = msg;
+  document.body.appendChild(t);
+  toastTimer = setTimeout(()=>t.remove(), 2800);
+}
+
+// ── NAV ───────────────────────────────────────
+function setNav(id) {
+  document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
+  document.getElementById('nav-'+id)?.classList.add('active');
+  if(id==='history') openPanel('historyPanel');
+}
+
+// ── BOOT ──────────────────────────────────────
+function boot() {
+  load();
+  // Apply saved settings
+  applyBranding();
+  if(STATE.settings.theme && STATE.settings.theme!=='leaf')
+    document.documentElement.setAttribute('data-theme',STATE.settings.theme);
+  updateBadge();
+  updateDBStats();
+  updateSessionPill();
+  updateSessionStats();
+  // Restore scan widgets from state
+  const container = document.getElementById('widgetsContainer');
+  container.innerHTML='';
+  if(STATE.scans.length) {
+    document.getElementById('emptyState').style.display='none';
+    STATE.scans.slice(0,30).forEach(r=>renderWidget(r,false));
+  }
+  // Bind scan events
+  const field=document.getElementById('scanField');
+  document.getElementById('scanGoBtn').addEventListener('click',()=>processScan(field.value));
+  field.addEventListener('keydown',e=>{ if(e.key==='Enter') processScan(field.value); });
+  field.focus();
+}
+
+// ── SPLASH SEQUENCE ───────────────────────────
+window.addEventListener('load', () => {
+  const fill=document.getElementById('splashFill');
+  const msg=document.getElementById('splashMsg');
+  const steps=[
+    [100,'Loading settings…',20],
+    [300,'Restoring database…',50],
+    [500,'Preparing scanner…',80],
+    [700,'Ready!',100],
+  ];
+  steps.forEach(([delay,text,pct])=>{
+    setTimeout(()=>{
+      fill.style.width=pct+'%';
+      msg.textContent=text;
+    }, delay);
+  });
+  setTimeout(()=>{
+    const sp=document.getElementById('splash');
+    sp.style.transition='opacity .4s ease';sp.style.opacity='0';
+    const appEl=document.getElementById('app');
+    appEl.style.display='flex';
+    setTimeout(()=>{sp.style.display='none';boot();},400);
+  },900);
+});
+
+
+</script>
+
+<script>
+if('serviceWorker' in navigator) {
+  const swCode = "const CACHE = 'pharmaguard-v1';\nconst ASSETS = ['/', '/index.html', '/manifest.json'];\n\nself.addEventListener('install', e => {\n  e.waitUntil(\n    caches.open(CACHE).then(c => c.addAll(ASSETS))\n  );\n  self.skipWaiting();\n});\n\nself.addEventListener('activate', e => {\n  e.waitUntil(\n    caches.keys().then(keys =>\n      Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))\n    )\n  );\n  self.clients.claim();\n});\n\nself.addEventListener('fetch', e => {\n  e.respondWith(\n    caches.match(e.request).then(r => r || fetch(e.request).then(res => {\n      if (res && res.status === 200 && e.request.method === 'GET') {\n        const clone = res.clone();\n        caches.open(CACHE).then(c => c.put(e.request, clone));\n      }\n      return res;\n    }))\n  );\n});\n";
+  const blob = new Blob([swCode], {type:'text/javascript'});
+  const url = URL.createObjectURL(blob);
+  navigator.serviceWorker.register(url).catch(()=>{});
+}
+</script>
+</body>
+</html>
